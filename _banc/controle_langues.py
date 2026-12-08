@@ -320,8 +320,8 @@ def main():
         verifie('api.nita.tv/m/' not in f.read_text(encoding='utf-8'), f'{f.relative_to(racine)} : PAS de compteur Umami')
     verifie((racine / 'images' / 'drapeaux' / 'LICENCE-flag-icons.txt').is_file(), 'drapeaux : la licence MIT de flag-icons')
     conf = (racine / 'confidentialite.html').read_text(encoding='utf-8') if (racine / 'confidentialite.html').is_file() else ''
-    for sec, titre, duree, mots in (('fr', "Mesure d'audience", '24 mois', ('aucun cookie', 'www.nita.tv', 'renouvelé chaque mois')),
-                                    ('en', 'Audience measurement', '24 months', ('no cookies', 'www.nita.tv', 'renewed every month'))):
+    for sec, titre, duree, mots in (('fr', "Mesure d'audience", '24 mois', ('aucun cookie', 'site de NitaTV', 'renouvelé chaque mois')),
+                                    ('en', 'Audience measurement', '24 months', ('no cookies', 'NitaTV website', 'renewed every month'))):
         bloc = re.search(rf'<section id="{sec}"[^>]*>(.*?)</section>', conf, re.S)
         bloc = bloc.group(1) if bloc else ''
         partie = re.search(rf'<h2[^>]*>{re.escape(titre)}</h2>(.*?)<h2', bloc, re.S)

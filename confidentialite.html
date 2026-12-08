@@ -32,13 +32,13 @@
 
   <section id="fr" lang="fr">
     <h1>Politique de confidentialité</h1>
-    <p class="date">En vigueur le 26 novembre 2026</p>
+    <p class="date">En vigueur le 8 décembre 2026</p>
 
     <p class="resume"><strong>En bref :</strong> NitaTV est un lecteur. Il ne fournit aucune chaîne ni aucun contenu.
     Pour vous ouvrir l'application (essai gratuit, abonnement), il vous connecte avec votre compte Google : le serveur
-    de NitaTV connaît alors <strong>l'identifiant et l'adresse e-mail de ce compte, un identifiant de votre appareil et
-    l'état de votre essai ou de votre abonnement</strong> — rien d'autre. Dans l'application : pas de publicité, pas de mesure
-    d'audience, pas de traceur (le site, lui, compte ses visites sans cookie : voir « Mesure d'audience »). Vos identifiants de fournisseur, vos playlists et ce que vous regardez restent sur votre
+    de NitaTV connaît alors <strong>l'identifiant et l'adresse e-mail de ce compte, un identifiant de votre appareil,
+    l'état de votre essai ou de votre abonnement et, pendant 30 jours, les jours où l'application l'a contacté</strong>
+    — rien d'autre. Dans l'application : pas de publicité, pas de traceur, aucun outil de mesure d'un tiers (le site, lui, compte ses visites sans cookie : voir « Mesure d'audience »). Vos identifiants de fournisseur, vos playlists et ce que vous regardez restent sur votre
     appareil.</p>
 
     <h2>Qui est responsable</h2>
@@ -61,7 +61,7 @@
     </ul>
 
     <h2>Ce que reçoit le serveur de NitaTV</h2>
-    <p>L'éditeur exploite un serveur, <em>api.nita.tv</em>, qui sert seulement à vous donner accès à l'application.
+    <p>L'éditeur exploite un serveur qui sert seulement à vous donner accès à l'application.
     Il reçoit et garde :</p>
     <ul>
       <li><strong>Votre compte Google</strong> : son identifiant unique et son adresse e-mail, que Google nous confirme
@@ -79,23 +79,27 @@
       <li><strong>Vos connexions</strong> : les jetons qui gardent votre appareil connecté. Le serveur n'en garde
       qu'une empreinte ; la connexion se prolonge tant que vous utilisez l'application, et cesse au plus tard après
       90 jours sans usage.</li>
+      <li><strong>Vos visites</strong> : à chaque ouverture, l'application demande au serveur si votre accès est
+      valable. Le serveur garde les jours de ces demandes, et celles qui ont échoué, pendant <strong>30 jours</strong>,
+      puis les efface. Ces informations servent seulement à vérifier que le service fonctionne bien, à corriger les
+      problèmes au fur et à mesure, et à savoir où l'application peut être améliorée.</li>
     </ul>
     <p>Le serveur ne reçoit <strong>pas</strong> vos identifiants de fournisseur, vos playlists en clair, ce que vous
-    regardez ni votre historique. Il ne tient aucun journal des connexions et ne garde aucune adresse IP. Il est
+    regardez ni votre historique de lecture. Il ne garde aucune adresse IP. Il est
     hébergé par un hébergeur établi à Francfort (Allemagne), dans l'Union européenne.</p>
 
     <h2>Se connecter ou ajouter une playlist avec son téléphone</h2>
     <ul>
-      <li><strong>Connexion par QR code</strong> : la télé affiche un QR code qui ouvre la page
-      <em>www.nita.tv/connexion</em> sur votre téléphone. Cette page utilise le service « Se connecter avec Google »
+      <li><strong>Connexion par QR code</strong> : la télé affiche un QR code qui ouvre une page
+      du site de NitaTV sur votre téléphone. Cette page utilise le service « Se connecter avec Google »
       (Google Identity Services) ; Google traite cette connexion selon sa propre politique. La page transmet au
       serveur la preuve de Google, et votre télé reçoit la connexion. Le QR code vaut 15 minutes et ne sert qu'une
       fois.</li>
-      <li><strong>Playlist par QR code</strong> : la page <em>www.nita.tv/ajouter</em> chiffre ce que vous saisissez
+      <li><strong>Playlist par QR code</strong> : une page du site de NitaTV chiffre ce que vous saisissez
       (adresse de la playlist, ou serveur, identifiant et mot de passe) <strong>sur votre téléphone</strong>, avec une
       clé que seule votre télé possède. Le serveur ne transporte qu'un bloc illisible : il ne peut pas le lire. Ce
       bloc est effacé dès que votre télé l'a reçu, et au plus tard après 24 heures.</li>
-      <li><strong>Suppression du compte</strong> : la page <a href="supprimer.html#fr"><em>www.nita.tv/supprimer</em></a>
+      <li><strong>Suppression du compte</strong> : la <a href="supprimer.html#fr">page de suppression du compte</a>
       utilise aussi « Se connecter avec Google », pour prouver que le compte à supprimer est le vôtre ; elle transmet
       la preuve de Google au serveur après votre confirmation.</li>
       <li>Ces pages ne gardent rien sur votre téléphone : pas de cookie à elles, pas de stockage, et les informations
@@ -105,25 +109,26 @@
     <h2>Pourquoi, et sur quelle base</h2>
     <ul>
       <li>Vous donner l'accès que vous avez demandé (essai, invitation, abonnement) : c'est l'exécution du service.</li>
-      <li>N'accorder qu'un essai par compte, et compter les appareils et les versions en service pour maintenir
-      l'application : c'est l'intérêt légitime de l'éditeur.</li>
+      <li>N'accorder qu'un essai par compte, compter les appareils et les versions en service, et suivre sur 30 jours
+      le bon fonctionnement du service, pour maintenir l'application et savoir où elle peut être améliorée : c'est
+      l'intérêt légitime de l'éditeur.</li>
     </ul>
     <p>Ces données ne sont ni vendues, ni louées, ni utilisées pour de la publicité. Elles ne sont communiquées
     qu'à Google, pour la connexion et l'abonnement, et à l'hébergeur du serveur.</p>
 
     <h2>Combien de temps</h2>
-    <p>Les QR codes et les playlists en transit sont effacés au plus tard après 24 heures ; les connexions, après
-    90 jours sans usage. Votre compte, vos appareils et l'état de votre accès sont gardés jusqu'à ce que vous
+    <p>Les QR codes et les playlists en transit sont effacés au plus tard après 24 heures ; les jours de visite,
+    après 30 jours ; les connexions, après 90 jours sans usage. Votre compte, vos appareils et l'état de votre accès sont gardés jusqu'à ce que vous
     supprimiez votre compte. Un compte inutilisé n'est <strong>jamais effacé d'office</strong> : si vous revenez,
     même des années plus tard, vous le retrouvez avec votre essai ou votre abonnement. Ce qui reste après une
     suppression est dit ci-dessous.</p>
 
     <h2>Mesure d'audience</h2>
-    <p>Cette mesure ne concerne <strong>que les pages d'accueil du site www.nita.tv</strong> : ni l'application
+    <p>Cette mesure ne concerne <strong>que les pages d'accueil du site de NitaTV</strong> : ni l'application
     NitaTV, qui n'envoie rien à ce compteur, ni les autres pages de ce site (connexion, ajout d'une playlist,
     suppression du compte, cette politique, les conditions), qui ne le chargent pas.</p>
     <p>Pour savoir combien de personnes visitent ce site, nous utilisons un compteur de visites installé sur notre
-    propre serveur (Umami, logiciel libre). Il ne dépose <strong>aucun cookie</strong>, ne vous suit pas d'un site à
+    propre serveur. Il ne dépose <strong>aucun cookie</strong>, ne vous suit pas d'un site à
     l'autre et ne transmet <strong>rien à un tiers</strong>. Il enregistre la page vue, le site d'où vous arrivez, la
     langue, le type d'appareil, de navigateur et de système, la taille de l'écran, et le pays, la région ou la ville
     approximatifs (déduits de l'adresse IP, qui, elle, <strong>n'est pas conservée</strong>). Pour compter les
@@ -146,7 +151,7 @@
       depuis <em>speed.cloudflare.com</em> et une mesure de latence vers <em>www.google.com</em>.</li>
       <li><strong>Abonnement</strong> : le paiement est entièrement géré par Google Play. NitaTV ne voit jamais vos
       données de paiement ; il reçoit seulement de Google l'état de votre abonnement.</li>
-      <li><strong>Le serveur de NitaTV</strong> (<em>api.nita.tv</em>), pour votre connexion et votre accès, comme
+      <li><strong>Le serveur de NitaTV</strong>, pour votre connexion et votre accès, comme
       décrit plus haut. Il voit votre adresse IP le temps de la connexion, sans l'enregistrer.</li>
       <li><strong>Google</strong>, pour vous connecter avec votre compte Google (« Continuer avec Google »).</li>
     </ul>
@@ -177,8 +182,8 @@
       <li>si ni l'un ni l'autre ne marche : écrivez depuis l'adresse de votre compte Google à
       <a href="mailto:contact@nita.tv">contact@nita.tv</a>.</li>
     </ul>
-    <p>La suppression efface du serveur votre compte, ses appareils, ses connexions et les playlists envoyées depuis un
-    téléphone pas encore reçues. Elle <strong>ne résilie pas</strong> un abonnement Google Play : il se résilie dans
+    <p>La suppression efface du serveur votre compte, ses appareils, ses connexions, ses jours de visite et les playlists
+    envoyées depuis un téléphone pas encore reçues. Elle <strong>ne résilie pas</strong> un abonnement Google Play : il se résilie dans
     Google Play.</p>
     <p>Après la suppression, le serveur garde seulement :</p>
     <ul>
@@ -200,12 +205,13 @@
 
   <section id="en" lang="en">
     <h1>Privacy policy</h1>
-    <p class="date">Effective November 26, 2026</p>
+    <p class="date">Effective December 8, 2026</p>
 
     <p class="resume"><strong>In short:</strong> NitaTV is a player. It provides no channels or content. To open the
     app for you (free trial, subscription), it signs you in with your Google account: NitaTV's server then knows
-    <strong>that account's identifier and email address, an identifier of your device, and the status of your trial or
-    subscription</strong> — nothing else. In the app: no ads, no analytics, no trackers (the website counts its visits without cookies: see “Audience measurement”). Your provider credentials, your playlists
+    <strong>that account's identifier and email address, an identifier of your device, the status of your trial or
+    subscription and, for 30 days, the days on which the app contacted it</strong> — nothing else. In the app: no ads,
+    no trackers, no third-party measurement tool (the website counts its visits without cookies: see “Audience measurement”). Your provider credentials, your playlists
     and what you watch stay on your device.</p>
 
     <h2>Who is responsible</h2>
@@ -228,7 +234,7 @@
     </ul>
 
     <h2>What NitaTV's server receives</h2>
-    <p>The publisher runs a server, <em>api.nita.tv</em>, whose only purpose is to give you access to the app. It
+    <p>The publisher runs a server whose only purpose is to give you access to the app. It
     receives and keeps:</p>
     <ul>
       <li><strong>Your Google account</strong>: its unique identifier and its email address, which Google confirms to us
@@ -246,22 +252,26 @@
       <li><strong>Your sign-ins</strong>: the tokens that keep your device signed in. The server keeps only a
       fingerprint of them; a sign-in is extended while you use the app and ends at the latest after 90 days without
       use.</li>
+      <li><strong>Your visits</strong>: each time it opens, the app asks the server whether your access is valid. The
+      server keeps the days of these requests, and those that failed, for <strong>30 days</strong>, then deletes them.
+      This information is used only to check that the service works properly, to fix problems as they arise, and to
+      see where the app can be improved.</li>
     </ul>
     <p>The server does <strong>not</strong> receive your provider credentials, your playlists in readable form, what you
-    watch or your history. It keeps no log of connections and keeps no IP address. It is hosted by a hosting provider
+    watch or your watch history. It keeps no IP address. It is hosted by a hosting provider
     based in Frankfurt (Germany), in the European Union.</p>
 
     <h2>Signing in or adding a playlist with your phone</h2>
     <ul>
-      <li><strong>QR code sign-in</strong>: the TV shows a QR code that opens <em>www.nita.tv/connexion</em> on your phone.
+      <li><strong>QR code sign-in</strong>: the TV shows a QR code that opens a page of the NitaTV website on your phone.
       That page uses Google's "Sign in with Google" service (Google Identity Services); Google processes that sign-in
       under its own policy. The page passes Google's proof to the server, and your TV receives the sign-in. The QR code
       is valid for 15 minutes and works only once.</li>
-      <li><strong>Playlist by QR code</strong>: the page <em>www.nita.tv/ajouter</em> encrypts what you enter (playlist
+      <li><strong>Playlist by QR code</strong>: a page of the NitaTV website encrypts what you enter (playlist
       address, or server, username and password) <strong>on your phone</strong>, with a key only your TV holds. The
       server only carries an unreadable block: it cannot read it. That block is deleted as soon as your TV has received
       it, and at the latest after 24 hours.</li>
-      <li><strong>Account deletion</strong>: the page <a href="supprimer.html#en"><em>www.nita.tv/supprimer</em></a> also
+      <li><strong>Account deletion</strong>: the <a href="supprimer.html#en">account deletion page</a> also
       uses "Sign in with Google", to prove that the account to delete is yours; it passes Google's proof to the server
       after you confirm.</li>
       <li>These pages keep nothing on your phone: no cookies of their own, no storage, and the QR code's information is
@@ -271,24 +281,24 @@
     <h2>Why, and on what basis</h2>
     <ul>
       <li>Giving you the access you asked for (trial, invitation, subscription): performance of the service.</li>
-      <li>Granting only one trial per account, and counting the devices and versions in use to maintain the app: the
-      publisher's legitimate interest.</li>
+      <li>Granting only one trial per account, counting the devices and versions in use, and following for 30 days how
+      well the service works, to maintain the app and see where it can be improved: the publisher's legitimate
+      interest.</li>
     </ul>
     <p>This data is never sold, rented or used for advertising. It is shared only with Google, for sign-in and the
     subscription, and with the server's hosting provider.</p>
 
     <h2>How long</h2>
-    <p>QR codes and playlists in transit are deleted after 24 hours at the latest; sign-ins after 90 days without use.
+    <p>QR codes and playlists in transit are deleted after 24 hours at the latest; visit days after 30 days; sign-ins after 90 days without use.
     Your account, your devices and your access status are kept until you delete your account. An unused account is
     <strong>never deleted automatically</strong>: if you come back, even years later, you find it with your trial or
     your subscription. What remains after a deletion is described below.</p>
 
     <h2>Audience measurement</h2>
-    <p>This measurement covers <strong>only the home pages of the www.nita.tv website</strong>: not the NitaTV app,
+    <p>This measurement covers <strong>only the home pages of the NitaTV website</strong>: not the NitaTV app,
     which sends nothing to this counter, nor the other pages of this site (signing in, adding a playlist, deleting
     your account, this policy, the terms), which do not load it.</p>
-    <p>To know how many people visit this site, we use a visit counter installed on our own server (Umami, free
-    software). It sets <strong>no cookies</strong>, does not follow you from one site to another and sends
+    <p>To know how many people visit this site, we use a visit counter installed on our own server. It sets <strong>no cookies</strong>, does not follow you from one site to another and sends
     <strong>nothing to a third party</strong>. It records the page viewed, the site you came from, the language, the
     type of device, browser and operating system, the screen size, and the approximate country, region or city
     (derived from the IP address, which itself <strong>is not kept</strong>). To count visitors without cookies, it
@@ -309,7 +319,7 @@
       <em>speed.cloudflare.com</em> and a latency check against <em>www.google.com</em>.</li>
       <li><strong>Subscription</strong>: payment is handled entirely by Google Play. NitaTV never sees your payment
       details; it only receives your subscription status from Google.</li>
-      <li><strong>NitaTV's server</strong> (<em>api.nita.tv</em>), for your sign-in and access, as described above. It
+      <li><strong>NitaTV's server</strong>, for your sign-in and access, as described above. It
       sees your IP address during the connection, without recording it.</li>
       <li><strong>Google</strong>, to sign you in with your Google account ("Continue with Google").</li>
     </ul>
@@ -339,7 +349,7 @@
       <li>if neither works: write from your Google account's address to
       <a href="mailto:contact@nita.tv">contact@nita.tv</a>.</li>
     </ul>
-    <p>Deletion erases from the server your account, its devices, its sign-ins and any playlists sent from a phone that
+    <p>Deletion erases from the server your account, its devices, its sign-ins, its visit days and any playlists sent from a phone that
     have not been received yet. It <strong>does not cancel</strong> a Google Play subscription: you cancel it in Google
     Play.</p>
     <p>After deletion, the server keeps only:</p>
